@@ -1,0 +1,107 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    background: #001e4d;
+}
+.app{
+    background: #fff;
+    width:40%;
+    max-width: 200 px;
+    margin:100px auto 0 ;
+    border-radius: 10px;
+    padding: 30px;
+}
+.app h1{
+    font-size: 25px;
+    color:#001e4d ;
+    font-weight: 200;
+    border-bottom:1px solid #333;
+    padding-bottom:30px ;
+}
+.quiz{
+    padding:20px 0;
+}
+.quiz h2{
+    font-size: 18px;
+    color:#001e4d;
+    font-weight: 600px ;
+}
+.btn{
+    background:#fff ;
+    color: #222;
+    font-weight: 500;
+    width: 100%;
+    border:1px solid #222;
+    padding:10px;
+    margin: 10px 0;
+    text-align: left;
+    border-radius:4px ;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+/* .btn:hover{
+ color:#fff ;   
+} */
+#next-btn{
+    background: #001e4d;
+    color: #fff;
+    font-weight: 500;
+    width: 150px;
+    padding: 1px;
+    margin: 20px auto 0;
+    border-radius: 4px;
+    cursor: pointer;
+    display: none;
+}
+.btn {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: left;
+    cursor: pointer;
+}
+
+.correct {
+    background-color: green;
+    color: white;
+}
+
+.incorrect {
+    background-color: red;
+    color: white;
+}
+
+
+/* Mobile Devices */
+@media screen and (max-width: 768px) {
+
+  .container {
+    width: 90%;
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .question {
+    font-size: 18px;
+  }
+
+  .option {
+    width: 100%;
+    font-size: 16px;
+    padding: 10px;
+    margin: 8px 0;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+  }
+}
